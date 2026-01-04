@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Connect Four AI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<h1>🤖 Connect Four AI
+    <button class="toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+
+</h1>
+
+<div class="scoreboard">
+  <span>Player 🔴: <b id="pScore">0</b></span>
+  <span>AI 🟡: <b id="aiScore">0</b></span>
+</div>
+
+<h3 id="status">Your Turn 🔴</h3>
+
+<div id="board"></div>
+
+<button onclick="resetGame()">Restart</button>
+
+<audio id="dropSound" src="drop.wav"></audio>
+<audio id="winSound" src="win.wav"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
